@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Shield, Plane, Users, TrendingUp, Clock, CheckCircle, XCircle, AlertCircle, Coffee, Hotel, DollarSign, Gift, Vote, Calendar, MapPin, ArrowRight, Coins, FileText, LogOut, Plus, Trash2, ShoppingCart, BookOpen } from 'lucide-react';
+import { Shield, Plane, Users, TrendingUp, Clock, CheckCircle, XCircle, AlertCircle, Coffee, Hotel, DollarSign, Gift, Vote, Calendar, MapPin, ArrowRight, Coins, Globe, FileText, LogOut, Plus, Trash2, ShoppingCart, BookOpen } from 'lucide-react';
 import Dialog from './components/Dialog';
 import Login from './components/Login';
 import Register from './components/Register';

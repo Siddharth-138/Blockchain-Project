@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { Mail, Lock, User, ArrowRight, Eye, EyeOff, CheckCircle } from 'lucide-react';
-import authService from '../services/authService';
 
 const Register = ({ onSwitchToLogin, onRegisterSuccess }) => {
   const [formData, setFormData] = useState({
@@ -88,11 +87,20 @@ const Register = ({ onSwitchToLogin, onRegisterSuccess }) => {
         return;
       }
 
-      // Call auth service
-      const response = await authService.register(formData);
-      onRegisterSuccess(response.user);
+      // Simulate API call
+      await new Promise(resolve => setTimeout(resolve, 1500));
+
+      // Mock account creation
+      const mockAccount = {
+        address: '0x' + Math.random().toString(16).substring(2, 42),
+        email: formData.email,
+        name: formData.fullName
+      };
+
+      localStorage.setItem('userAccount', JSON.stringify(mockAccount));
+      onRegisterSuccess(mockAccount);
     } catch (err) {
-      setError(err.message || 'Registration failed. Please try again.');
+      setError('Registration failed. Please try again.');
     } finally {
       setIsLoading(false);
     }
