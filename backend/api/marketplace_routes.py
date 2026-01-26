@@ -2,15 +2,18 @@ import os
 import json
 import uuid
 from datetime import datetime
+from pathlib import Path
 from flask import Blueprint, request, jsonify
 
 marketplace_routes = Blueprint('marketplace_routes', __name__)
 
-TICKETS_DB = './backend/tickets.json'
+# Get the path to tickets.json relative to the backend directory
+BACKEND_DIR = Path(__file__).parent.parent
+TICKETS_DB = BACKEND_DIR / 'tickets.json'
 
 def load_tickets():
     """Load tickets database"""
-    if os.path.exists(TICKETS_DB):
+    if TICKETS_DB.exists():
         with open(TICKETS_DB, 'r') as f:
             return json.load(f)
     return {"owned_tickets": [], "listed_tickets": [], "purchase_history": []}

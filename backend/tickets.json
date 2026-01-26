@@ -49,6 +49,19 @@
       "airline": "American Airlines",
       "status": "owned",
       "bookingSource": "booking"
+    },
+    {
+      "id": "TKTD631E3EA",
+      "owner": "0x0bf098464578d8",
+      "flightNumber": "AA4521",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "seat": "12A",
+      "class": "Economy",
+      "price": 399,
+      "airline": "American Airlines",
+      "status": "owned",
+      "purchaseSource": "marketplace"
     }
   ],
   "listed_tickets": [
@@ -66,21 +79,6 @@
       "airline": "United Airlines",
       "listedDate": "2026-01-26",
       "discount": 28
-    },
-    {
-      "id": "LST7C911A86",
-      "ticketId": "TKT32FAEEDC",
-      "seller": "0x0000000000000000000000000000000000000004",
-      "flightNumber": "AA4521",
-      "route": "JFK \u00e2\u2020\u2019 LAX",
-      "date": "2026-02-15",
-      "seat": "12A",
-      "class": "Economy",
-      "originalPrice": 180,
-      "listingPrice": 399,
-      "airline": "American Airlines",
-      "listedDate": "2026-01-26",
-      "discount": -122
     }
   ],
   "purchase_history": [
@@ -105,6 +103,29 @@
       "seller": "0x0000000000000000000000000000000000000001",
       "purchasePrice": 180,
       "purchaseDate": "2026-01-26 22:15:26",
+      "status": "completed"
+    },
+    {
+      "id": "PUR4EA62DC0",
+      "listing": {
+        "id": "LST7C911A86",
+        "ticketId": "TKT32FAEEDC",
+        "seller": "0x0000000000000000000000000000000000000004",
+        "flightNumber": "AA4521",
+        "route": "JFK \u00e2\u2020\u2019 LAX",
+        "date": "2026-02-15",
+        "seat": "12A",
+        "class": "Economy",
+        "originalPrice": 180,
+        "listingPrice": 399,
+        "airline": "American Airlines",
+        "listedDate": "2026-01-26",
+        "discount": -122
+      },
+      "buyer": "0x0bf098464578d8",
+      "seller": "0x0000000000000000000000000000000000000004",
+      "purchasePrice": 399,
+      "purchaseDate": "2026-01-27 00:04:10",
       "status": "completed"
     }
   ],
