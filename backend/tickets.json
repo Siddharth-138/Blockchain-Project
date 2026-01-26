@@ -1,0 +1,181 @@
+{
+  "owned_tickets": [
+    {
+      "id": "TKT001",
+      "owner": "0x0000000000000000000000000000000000000001",
+      "flightNumber": "AA4521",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "seat": "12A",
+      "class": "Economy",
+      "price": 250,
+      "airline": "American Airlines",
+      "status": "owned"
+    },
+    {
+      "id": "TKT002",
+      "owner": "0x0000000000000000000000000000000000000001",
+      "flightNumber": "UA2341",
+      "route": "SFO \u00e2\u2020\u2019 ORD",
+      "date": "2026-02-18",
+      "seat": "8C",
+      "class": "Business",
+      "price": 580,
+      "airline": "United Airlines",
+      "status": "owned"
+    },
+    {
+      "id": "TKT32FAEEDC",
+      "owner": "0x0000000000000000000000000000000000000004",
+      "flightNumber": "AA4521",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "seat": "12A",
+      "class": "Economy",
+      "price": 180,
+      "airline": "American Airlines",
+      "status": "owned",
+      "purchaseSource": "marketplace"
+    },
+    {
+      "id": "TKTF3E04E99",
+      "owner": "0x0000000000000000000000000000000000000004",
+      "flightNumber": "AA4521",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "seat": "12B",
+      "class": "Economy",
+      "price": 250,
+      "airline": "American Airlines",
+      "status": "owned",
+      "bookingSource": "booking"
+    }
+  ],
+  "listed_tickets": [
+    {
+      "id": "LST002",
+      "ticketId": "TKT002",
+      "seller": "0x0000000000000000000000000000000000000001",
+      "flightNumber": "UA2341",
+      "route": "SFO \u00e2\u2020\u2019 ORD",
+      "date": "2026-02-18",
+      "seat": "8C",
+      "class": "Business",
+      "originalPrice": 580,
+      "listingPrice": 420,
+      "airline": "United Airlines",
+      "listedDate": "2026-01-26",
+      "discount": 28
+    },
+    {
+      "id": "LST7C911A86",
+      "ticketId": "TKT32FAEEDC",
+      "seller": "0x0000000000000000000000000000000000000004",
+      "flightNumber": "AA4521",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "seat": "12A",
+      "class": "Economy",
+      "originalPrice": 180,
+      "listingPrice": 399,
+      "airline": "American Airlines",
+      "listedDate": "2026-01-26",
+      "discount": -122
+    }
+  ],
+  "purchase_history": [
+    {
+      "id": "PUR34B370D2",
+      "listing": {
+        "id": "LST001",
+        "ticketId": "TKT001",
+        "seller": "0x0000000000000000000000000000000000000001",
+        "flightNumber": "AA4521",
+        "route": "JFK \u00e2\u2020\u2019 LAX",
+        "date": "2026-02-15",
+        "seat": "12A",
+        "class": "Economy",
+        "originalPrice": 250,
+        "listingPrice": 180,
+        "airline": "American Airlines",
+        "listedDate": "2026-01-26",
+        "discount": 28
+      },
+      "buyer": "0x0000000000000000000000000000000000000004",
+      "seller": "0x0000000000000000000000000000000000000001",
+      "purchasePrice": 180,
+      "purchaseDate": "2026-01-26 22:15:26",
+      "status": "completed"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BKG25A33314",
+      "passenger": "0x0000000000000000000000000000000000000004",
+      "flightId": "FLT001",
+      "flightNumber": "AA4521",
+      "airline": "American Airlines",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "seat": "12B",
+      "class": "Economy",
+      "price": 250,
+      "bookingDate": "2026-01-26 22:27:27",
+      "status": "confirmed"
+    }
+  ],
+  "available_flights": [
+    {
+      "id": "FLT001",
+      "flightNumber": "AA4521",
+      "airline": "American Airlines",
+      "route": "JFK \u00e2\u2020\u2019 LAX",
+      "date": "2026-02-15",
+      "departTime": "08:00",
+      "arrivalTime": "11:30",
+      "duration": "5h 30m",
+      "price": 250,
+      "class": "Economy",
+      "availableSeats": 12
+    },
+    {
+      "id": "FLT002",
+      "flightNumber": "UA2341",
+      "airline": "United Airlines",
+      "route": "SFO \u00e2\u2020\u2019 ORD",
+      "date": "2026-02-18",
+      "departTime": "10:00",
+      "arrivalTime": "16:45",
+      "duration": "4h 45m",
+      "price": 580,
+      "class": "Business",
+      "availableSeats": 8
+    },
+    {
+      "id": "FLT003",
+      "flightNumber": "DL456",
+      "airline": "Delta Airlines",
+      "route": "LHR \u00e2\u2020\u2019 CDG",
+      "date": "2026-02-20",
+      "departTime": "14:00",
+      "arrivalTime": "15:30",
+      "duration": "1h 30m",
+      "price": 120,
+      "class": "Economy",
+      "availableSeats": 25
+    },
+    {
+      "id": "FLT004",
+      "flightNumber": "BA789",
+      "airline": "British Airways",
+      "route": "BOM \u00e2\u2020\u2019 DXB",
+      "date": "2026-02-22",
+      "departTime": "23:30",
+      "arrivalTime": "01:30",
+      "duration": "2h 00m",
+      "price": 180,
+      "class": "Economy",
+      "availableSeats": 18
+    }
+  ]
+}
